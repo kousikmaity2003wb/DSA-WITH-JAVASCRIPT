@@ -1,0 +1,1 @@
+# JavaScript Polyfills\n\nSmall learning implementations of common JavaScript methods. These are educational examples, not production replacements.\n

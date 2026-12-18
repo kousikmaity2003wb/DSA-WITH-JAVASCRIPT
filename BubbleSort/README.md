@@ -1,0 +1,1 @@
+# Bubble Sort\n\nBubble sort repeatedly compares adjacent elements. Time complexity: O(n²).\n

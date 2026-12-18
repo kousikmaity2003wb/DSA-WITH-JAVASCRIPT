@@ -1,0 +1,1 @@
+# Binary Search\n\nBinary search works on a sorted array. Time complexity: O(log n).\n
